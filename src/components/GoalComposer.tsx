@@ -45,16 +45,21 @@ function GoalComposer({ goal, setGoal, onPlan }: GoalComposerProps) {
                 This chat uses Claude Sonnet 4.6
             </p>
 
-            <div className="flex flex-wrap justify-center gap-2">
-                {EXAMPLES.map((ex) => (
-                    <button
-                        key={ex}
-                        onClick={() => setGoal(ex)}
-                        className="cursor-pointer rounded-full border border-(--border-subtle) bg-(--surface-card) px-3.5 py-1.5 text-sm text-(--text-primary) transition duration-150 hover:border-(--border-default)"
-                    >
-                        {ex}
-                    </button>
-                ))}
+            <div className="flex flex-col items-center gap-3">
+                <p className="text-xs font-medium uppercase tracking-(--tracking-label) text-(--text-muted)">
+                    Example task
+                </p>
+                <div className="flex flex-wrap justify-center gap-2">
+                    {EXAMPLES.map((ex) => (
+                        <button
+                            key={ex}
+                            onClick={() => setGoal(ex)}
+                            className="cursor-pointer rounded-full border border-(--border-subtle) bg-(--surface-card) px-3.5 py-1.5 text-sm text-(--text-primary) transition duration-150 hover:border-(--border-default)"
+                        >
+                            {ex}
+                        </button>
+                    ))}
+                </div>
             </div>
         </div>
     );
