@@ -12,8 +12,8 @@
   --color-apricot: #ff8940;
   --color-periwinkle: #e7ecff;
   --color-forest: #2a5c4e;
-  /* Hero headline text only */
-  --gradient-apricot: linear-gradient(90deg, rgb(254, 129, 228), rgb(254, 129, 228) 31%, rgb(253, 169, 0) 88%);
+  /* Wordmark only, matches public/favicon.svg: too light for body text */
+  --color-brand: #0fb28c;
   /* Logo mark only */
   --gradient-prism: conic-gradient(from 270deg, rgb(129, 129, 255) 15%, rgb(51, 219, 219) 40%, rgb(51, 213, 142) 55%, rgb(255, 214, 51) 65%, rgb(252, 82, 125) 85%, rgb(129, 129, 255) 100%);
 
